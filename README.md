@@ -41,8 +41,6 @@ Atualmente, amplio meus conhecimentos em desenvolvimento Full Stack e exploro a 
 | **Biblioteca 3 Pilares** | Biblioteca digital de livros, audiolivros, músicas e reflexões, com recursos de PWA. |
 | **Portfólio** | Catálogo profissional de projetos com painel administrativo, em desenvolvimento. |
 
-Os códigos-fonte dos sistemas são mantidos em repositórios privados quando necessário.
-
 ## Como trabalho
 
 - **Entendimento da necessidade:** procuro compreender os problemas e a rotina de quem utilizará a solução.
