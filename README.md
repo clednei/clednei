@@ -4,7 +4,7 @@
 
 Minha trajetória combina experiência em infraestrutura e suporte técnico com o desenvolvimento de aplicações web. Tenho perfil autodidata e busco continuamente transformar ideias em soluções funcionais por meio de estudo, experimentação e projetos práticos.
 
-Atualmente, amplio meus conhecimentos em desenvolvimento Full Stack e exploro a inteligência artificial como ferramenta de desenvolvimento, automação e inovação.
+Atualmente, aprimoro meus conhecimentos em desenvolvimento Full Stack e utilizo a inteligência artificial como ferramenta de desenvolvimento de software, automação de processos e inovação tecnológica.
 
 ## Trajetória profissional
 
