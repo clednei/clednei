@@ -2,6 +2,8 @@
 
 **Analista de Suporte de TI | Desenvolvedor Web | IA Aplicada**
 
+🌐 **[Acesse meu portfólio profissional](https://clednei.profitchannel.com.br)**
+
 Minha trajetória combina experiência em infraestrutura e suporte técnico com o desenvolvimento de aplicações web. Tenho perfil autodidata e busco continuamente transformar ideias em soluções funcionais por meio de estudo, experimentação e projetos práticos.
 
 Atualmente, aprimoro meus conhecimentos em desenvolvimento Full Stack e utilizo a inteligência artificial como ferramenta de desenvolvimento de software, automação de processos e inovação tecnológica.
@@ -39,7 +41,13 @@ Atualmente, aprimoro meus conhecimentos em desenvolvimento Full Stack e utilizo 
 | **Projeto Fit** | Aplicação em desenvolvimento para acompanhamento de alimentação, atividades e metas. |
 | **Trinity** | Plataforma para organização de projetos e acompanhamento de tarefas. |
 | **Biblioteca 3 Pilares** | Biblioteca digital de livros, audiolivros, músicas e reflexões, com recursos de PWA. |
-| **Portfólio** | Catálogo profissional de projetos com painel administrativo, em desenvolvimento. |
+| **[Portfólio](https://clednei.profitchannel.com.br)** | Catálogo profissional de projetos com painel administrativo, publicado. |
+
+## Demonstrações técnicas
+
+- [Laravel Demo](https://github.com/clednei/laravel-demo) — API de tarefas com autenticação e testes automatizados.
+- [IA Aplicada Demo](https://github.com/clednei/ia-aplicada-demo) — assistente com recuperação de conhecimento e testes automatizados.
+- [Catálogo de projetos](https://github.com/clednei/portfolio-projetos).
 
 ## Como trabalho
 
